@@ -64,6 +64,3 @@ if one_num % 5 == 0 and two_num % 2 != 0:
     print("Intersting pair!")
 else:
     print("Plain pair.")
-
-
-
