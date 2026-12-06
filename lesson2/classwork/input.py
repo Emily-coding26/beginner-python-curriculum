@@ -1,5 +1,5 @@
 name = input("What is your name? ")
-print("Hi, "  name  "!")
+print("Hi, ",name, "!")
 
 
 year = input("What year is it?")
